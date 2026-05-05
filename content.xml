@@ -1,0 +1,1877 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260505141012536CX4</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260505141012ZF100K</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>FERIA DE LAS CULTURAS</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>ROSAMARY CAYUELA</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Realizar una feria de las culturas junto con la coordinadora de Igualdad del centro. Se trata de un proyecto colaborativo en el cual trabajarán conjuntamente dos etapas educativas diferentes; por un lado, los alumnos de mi tutoría (2º Ciclo formativo grado superior Agencias de Viajes y Gestión de Eventos) y por otro, los alumnos de 2º ESO. </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1777982995190</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-moskl6jj-8m7abx238</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>GUÍA DIDÁCTICA</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moskl6jj-8m7abx238</odePageId>
+      <odeBlockId>20260420165853YMAOQD</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moskl6jj-8m7abx238</odePageId>
+          <odeBlockId>20260420165853YMAOQD</odeBlockId>
+          <odeIdeviceId>20260420105619PRNTBW</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="textIdeviceContent"><div class="exe-text-activity"><p>Bienvenido al proyecto "Feria de las Culturas"¡¡</p>
+<p>En el mes de febrero se realizará la "Feria de las Culturas", que será visitada por el alumnado de 2º ESO y otros muchos miembros de la comunidad escolar.</p>
+<p>Los alumnos de mi tutoría crearán stand de las diferentes nacionalidades del alumnado del centro (cada stand estará dedicado a un país o conjunto de países). La actividad está dirigida a ambos grupos, pero yo evaluaré a mi tutoría (2º FP GS Agencias de viaje y gestión de Eventos), la profesora de Educación Física, que es también la coordinadora de Igualdad del centro, evaluará separadamente a su grupo. Los alumnos de la ESO nos aportarán material para el stand: folletos, comidas típicas, vestimenta típica, cartelería, etc. Que realizarán en las horas que le asigne la tutora de Educación Física. A mi grupo (2º FPGS Agencias de viajes y gestión de Eventos) les asignaré diferentes tareas que deberán aportar al stand.</p>
+<p> En cada stand habrá un alumno de mi tutoría y un alumno de la ESO, y habrá información sobre el país en cuestión, talleres, comida típica, exhibiciones de bailes regionales, etc.</p>
+<p><img src="{{context_path}}/content/resources/20260420105619PRNTBW/FOTO FERIA DE LAS CULTURAS.jpg" alt="FOTO FERIA DE LAS CULTURAS" title="FOTO FERIA DE LAS CULTURAS" width="1200" height="675" /></p>
+<p></p></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260420105619PRNTBW","textInfoDurationInput":"","textInfoParticipantsInput":"","textInfoDurationTextInput":"Duration:","textInfoParticipantsTextInput":"Grouping:","textTextarea":"<p>Bienvenido al proyecto \"Feria de las Culturas\"¡¡</p>\n<p>En el mes de febrero se realizará la \"Feria de las Culturas\", que será visitada por el alumnado de 2º ESO y otros muchos miembros de la comunidad escolar.</p>\n<p>Los alumnos de mi tutoría crearán stand de las diferentes nacionalidades del alumnado del centro (cada stand estará dedicado a un país o conjunto de países). La actividad está dirigida a ambos grupos, pero yo evaluaré a mi tutoría (2º FP GS Agencias de viaje y gestión de Eventos), la profesora de Educación Física, que es también la coordinadora de Igualdad del centro, evaluará separadamente a su grupo. Los alumnos de la ESO nos aportarán material para el stand: folletos, comidas típicas, vestimenta típica, cartelería, etc. Que realizarán en las horas que le asigne la tutora de Educación Física. A mi grupo (2º FPGS Agencias de viajes y gestión de Eventos) les asignaré diferentes tareas que deberán aportar al stand.</p>\n<p> En cada stand habrá un alumno de mi tutoría y un alumno de la ESO, y habrá información sobre el país en cuestión, talleres, comida típica, exhibiciones de bailes regionales, etc.</p>\n<p><img src=\"files/tmp/2026/04/20/20260420105619FBDFNL/20260420105619PRNTBW/FOTO FERIA DE LAS CULTURAS.jpg\" alt=\"FOTO FERIA DE LAS CULTURAS\" title=\"FOTO FERIA DE LAS CULTURAS\" width=\"1200\" height=\"675\" /></p>\n<p></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moskl6jl-0b32v5gdr</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¿DE QUÉ SE TRATA?</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿DE QUÉ SE TRATA?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿DE QUÉ SE TRATA?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moskl6jl-0b32v5gdr</odePageId>
+      <odeBlockId>20260420165853TSVOKQ</odeBlockId>
+      <blockName>Download source file</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>6</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moskl6jl-0b32v5gdr</odePageId>
+          <odeBlockId>20260420165853TSVOKQ</odeBlockId>
+          <odeIdeviceId>20260420105619UMRRGX</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td>FERIA DE LAS CULTURAS</td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td>Realizar una feria de las culturas junto con la coordinadora de Igualdad del centro. Se trata de un proyecto colaborativo en el cual trabajarán conjuntamente dos etapas educativas diferentes; por un lado, los alumnos de mi tutoría (2º Ciclo formativo grado superior Agencias de Viajes y Gestión de Eventos) y por otro, los alumnos de 2º ESO.</td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td>Ángela Oteros Grande</td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td><a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license" class="cc cc-by-sa"><span></span>Creative Commons BY-SA 4.0</a></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="http://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp">Descargar el fichero .elp</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moskl6jm-5y7cmjakk</odePageId>
+  <odeParentPageId>page-moskl6jl-0b32v5gdr</odeParentPageId>
+  <pageName>OBJETIVOS</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>OBJETIVOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>OBJETIVOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moskl6jm-5y7cmjakk</odePageId>
+      <odeBlockId>20260420165853YWQIBR</odeBlockId>
+      <blockName>Objectives</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>10</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moskl6jm-5y7cmjakk</odePageId>
+          <odeBlockId>20260420165853YWQIBR</odeBlockId>
+          <odeIdeviceId>20260420105619VNTOIF</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="textIdeviceContent"><div class="exe-text-activity"><p>Los alumnos de mi tutoría crearán stand de las diferentes nacionalidades del alumnado del centro. La actividad está dirigida a ambos grupos, pero yo evaluaré a mi tutoría (2º FP GS Agencias de viaje y gestión de Eventos), la profesora de Educación Física, que es también la coordinadora de Igualdad del centro, evaluará separadamente a su grupo. Los alumnos de la ESO nos aportarán material para el stand: folletos, comidas típicas, vestimenta típica, cartelería, etc. Que realizarán en las horas que le asigne la tutora de Educación Física. A mi grupo (2º FPGS Agencias de viajes y gestión de Eventos) les asignaré diferentes tareas que deberán aportar al stand.</p>
+<p> En cada stand habrá un alumno de mi tutoría y un alumno de la ESO, y habrá información sobre el país en cuestión, talleres, comida típica, exhibiciones de bailes regionales, etc.</p>
+<p style="text-align: center;"><img src="{{context_path}}/content/resources/20260420105619VNTOIF/FOTOS_BANDERAS.jpg" alt="PAISES" title="PAISES" width="62" height="50" /></p></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260420105619VNTOIF","textInfoDurationInput":"","textInfoParticipantsInput":"","textInfoDurationTextInput":"Duration:","textInfoParticipantsTextInput":"Grouping:","textTextarea":"<p>Los alumnos de mi tutoría crearán stand de las diferentes nacionalidades del alumnado del centro. La actividad está dirigida a ambos grupos, pero yo evaluaré a mi tutoría (2º FP GS Agencias de viaje y gestión de Eventos), la profesora de Educación Física, que es también la coordinadora de Igualdad del centro, evaluará separadamente a su grupo. Los alumnos de la ESO nos aportarán material para el stand: folletos, comidas típicas, vestimenta típica, cartelería, etc. Que realizarán en las horas que le asigne la tutora de Educación Física. A mi grupo (2º FPGS Agencias de viajes y gestión de Eventos) les asignaré diferentes tareas que deberán aportar al stand.</p>\n<p> En cada stand habrá un alumno de mi tutoría y un alumno de la ESO, y habrá información sobre el país en cuestión, talleres, comida típica, exhibiciones de bailes regionales, etc.</p>\n<p style=\"text-align: center;\"><img src=\"files/tmp/2026/04/20/20260420105619FBDFNL/20260420105619VNTOIF/FOTOS_BANDERAS.jpg\" alt=\"PAISES\" title=\"PAISES\" width=\"62\" height=\"50\" /></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moskl6jn-tzng7dgwd</odePageId>
+  <odeParentPageId>page-moskl6jm-5y7cmjakk</odeParentPageId>
+  <pageName>AGRUPAMIENTOS Y SESIONES</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>AGRUPAMIENTOS Y SESIONES</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>AGRUPAMIENTOS Y SESIONES</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moskl6jn-tzng7dgwd</odePageId>
+      <odeBlockId>20260420165853MMTPRC</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>14</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moskl6jn-tzng7dgwd</odePageId>
+          <odeBlockId>20260420165853MMTPRC</odeBlockId>
+          <odeIdeviceId>20260420105619WOHZME</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="textIdeviceContent"><div class="exe-text-activity"><p>El trabajo se realizará en grupos de 4, nombrando un portavoz de cada grupo. En cuanto a la temporalización total del proyecto consta de 7 sesiones de 1 hora de duración cada una.</p></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260420105619WOHZME","textInfoDurationInput":"","textInfoParticipantsInput":"","textInfoDurationTextInput":"Duration:","textInfoParticipantsTextInput":"Grouping:","textTextarea":"<p>El trabajo se realizará en grupos de 4, nombrando un portavoz de cada grupo. En cuanto a la temporalización total del proyecto consta de 7 sesiones de 1 hora de duración cada una.</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moskl6jn-tzng7dgwd</odePageId>
+      <odeBlockId>20260420165853EHQPRY</odeBlockId>
+      <blockName>Reflection</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>17</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moskl6jn-tzng7dgwd</odePageId>
+          <odeBlockId>20260420165853EHQPRY</odeBlockId>
+          <odeIdeviceId>20260420105619MQMKUM</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="textIdeviceContent"><div class="exe-text-activity"><p>· ¿Quién va a coordinar el equipo? será quien se asegure de que cada persona cumple con su responsabiliad. También sirve de enlace para hablar con el profesor o l@s alumn@s de FP que dirigirán el proyecto.</p></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260420105619MQMKUM","textInfoDurationInput":"","textInfoParticipantsInput":"","textInfoDurationTextInput":"Duration:","textInfoParticipantsTextInput":"Grouping:","textTextarea":"<p>· ¿Quién va a coordinar el equipo? será quien se asegure de que cada persona cumple con su responsabiliad. También sirve de enlace para hablar con el profesor o l@s alumn@s de FP que dirigirán el proyecto.</p>","textFeedbackInput":"","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moskl6jo-y8m80cu0n</odePageId>
+  <odeParentPageId>page-moskl6jn-tzng7dgwd</odeParentPageId>
+  <pageName>ORIENTACIONES PARA EL PROFESORADO</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ORIENTACIONES PARA EL PROFESORADO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ORIENTACIONES PARA EL PROFESORADO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moskl6jo-y8m80cu0n</odePageId>
+      <odeBlockId>20260420165853VIRCEP</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>20</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moskl6jo-y8m80cu0n</odePageId>
+          <odeBlockId>20260420165853VIRCEP</odeBlockId>
+          <odeIdeviceId>20260420105619GXKSLK</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="textIdeviceContent"><div class="exe-text-activity"><p>A través de este Padlet podréis obs<span style="font-size: 1.05em;">ervar las diferentes actividades que vamos a ir haciendo a lo largo del proyecto de una forma más visual y práctica.</span></p>
+<p style="text-align: left;"><a href="https://padlet.com/aotegra440/feria-de-las-culturas-rktgr7kelofzxy21" title="FERIA DE LAS CULTURAS">PADLET FERIA DE LAS CULTURAS</a></p></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260420105619GXKSLK","textInfoDurationInput":"","textInfoParticipantsInput":"","textInfoDurationTextInput":"Duration:","textInfoParticipantsTextInput":"Grouping:","textTextarea":"<p>A través de este Padlet podréis obs<span style=\"font-size: 1.05em;\">ervar las diferentes actividades que vamos a ir haciendo a lo largo del proyecto de una forma más visual y práctica.</span></p>\n<p style=\"text-align: left;\"><a href=\"https://padlet.com/aotegra440/feria-de-las-culturas-rktgr7kelofzxy21\" title=\"FERIA DE LAS CULTURAS\">PADLET FERIA DE LAS CULTURAS</a></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moskl6jp-ivi36wls7</odePageId>
+  <odeParentPageId>page-moskl6jo-y8m80cu0n</odeParentPageId>
+  <pageName>HERRAMIENTAS DIGITALES</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>HERRAMIENTAS DIGITALES</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>HERRAMIENTAS DIGITALES</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moskl6jp-ivi36wls7</odePageId>
+      <odeBlockId>20260420165853BHWIZE</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>23</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moskl6jp-ivi36wls7</odePageId>
+          <odeBlockId>20260420165853BHWIZE</odeBlockId>
+          <odeIdeviceId>20260420105619VJDNCB</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="textIdeviceContent"><div class="exe-text-activity"><p style="text-align: center;"><img src="{{context_path}}/content/resources/20260420105619VJDNCB/FOTO_SYMBALOO.jpg" alt="SYMBALOO" title="SYMBALOO" width="167" height="100" /></p>
+<p>En la herramienta digital SYMBALOO podréis acceder a todas las páginas webs que deben consultarse y utilizar para realizar el proyecto.</p>
+<p><a href="https://www.symbaloo.com/shared/AAAABB3y4nEAA41_lqtcTg==" title="SYMBALOO">HERRAMIENTAS DIGITALES UTILIZADAS</a></p></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260420105619VJDNCB","textInfoDurationInput":"","textInfoParticipantsInput":"","textInfoDurationTextInput":"Duration:","textInfoParticipantsTextInput":"Grouping:","textTextarea":"<p style=\"text-align: center;\"><img src=\"files/tmp/2026/04/20/20260420105619FBDFNL/20260420105619VJDNCB/FOTO_SYMBALOO.jpg\" alt=\"SYMBALOO\" title=\"SYMBALOO\" width=\"167\" height=\"100\" /></p>\n<p>En la herramienta digital SYMBALOO podréis acceder a todas las páginas webs que deben consultarse y utilizar para realizar el proyecto.</p>\n<p><a href=\"https://www.symbaloo.com/shared/AAAABB3y4nEAA41_lqtcTg==\" title=\"SYMBALOO\">HERRAMIENTAS DIGITALES UTILIZADAS</a></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moskl6jp-2ur6whho5</odePageId>
+  <odeParentPageId>page-moskl6jp-ivi36wls7</odeParentPageId>
+  <pageName>INSTRUMENTOS DE EVALUACIÓN</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INSTRUMENTOS DE EVALUACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INSTRUMENTOS DE EVALUACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moskl6jp-2ur6whho5</odePageId>
+      <odeBlockId>20260420165853IPAAEN</odeBlockId>
+      <blockName>RÚBRICA EXPOSICIONES ORALES</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>27</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moskl6jp-2ur6whho5</odePageId>
+          <odeBlockId>20260420165853IPAAEN</odeBlockId>
+          <odeIdeviceId>20260420105619UJLKAD</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="textIdeviceContent"><div class="exe-text-activity"><p><img src="{{context_path}}/content/resources/20260420105619UJLKAD/img0.png" width="867" height="778" alt="R" /></p></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260420105619UJLKAD","textInfoDurationInput":"","textInfoParticipantsInput":"","textInfoDurationTextInput":"Duration:","textInfoParticipantsTextInput":"Grouping:","textTextarea":"<p><img src=\"files/tmp/2026/04/20/20260420105619FBDFNL/20260420105619UJLKAD/img0.png\" width=\"867\" height=\"778\" alt=\"R\" /></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moskl6jq-czz49lirs</odePageId>
+  <odeParentPageId>page-moskl6jp-ivi36wls7</odeParentPageId>
+  <pageName>PORFOLIO DIGITAL</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PORFOLIO DIGITAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PORFOLIO DIGITAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moskl6jq-czz49lirs</odePageId>
+      <odeBlockId>20260420165853GMVUES</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>31</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moskl6jq-czz49lirs</odePageId>
+          <odeBlockId>20260420165853GMVUES</odeBlockId>
+          <odeIdeviceId>20260420105619LFIWXB</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="textIdeviceContent"><div class="exe-text-activity"><p><img src="{{context_path}}/content/resources/20260420105619LFIWXB/FOTO_PADLET.png" alt="padlet" title="padlet" width="147" height="147" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p>El segundo instrumento de evaluación será un porfolio digital utilizando la herramienta “Padlet”, en el mismo deberán aparecer las respuestas a las siguientes preguntas:</p>
+<p>·       ¿Cuál es la herramienta gráfica clave para planificar las tareas en la organización de eventos y cómo se utiliza?</p>
+<p>·       ¿Cuántas fases existen en la planificación de un evento?</p>
+<p>·       Describe brevemente la importancia de la fase de preparación en la organización de un evento.</p>
+<p>·       ¿Qué elementos se deben definir durante la entrevista/reunión en la fase de preparación?</p>
+<p>·       ¿Por qué se aconseja utilizar un formato audiovisual (como 3D o PPT) en la fase de elaboración de un evento?</p>
+<p>·       ¿Qué dos documentos clave se deben realizar en la fase de elaboración?</p>
+<p>·       ¿Cuál es el principal objetivo de la fase de ejecución de un evento?</p>
+<p>·       ¿Qué actividades se realizan durante la fase de evaluación de un evento? ¿Por qué es importante?</p>
+<p></p></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260420105619LFIWXB","textInfoDurationInput":"","textInfoParticipantsInput":"","textInfoDurationTextInput":"Duration:","textInfoParticipantsTextInput":"Grouping:","textTextarea":"<p><img src=\"files/tmp/2026/04/20/20260420105619FBDFNL/20260420105619LFIWXB/FOTO_PADLET.png\" alt=\"padlet\" title=\"padlet\" width=\"147\" height=\"147\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p>El segundo instrumento de evaluación será un porfolio digital utilizando la herramienta “Padlet”, en el mismo deberán aparecer las respuestas a las siguientes preguntas:</p>\n<p>·       ¿Cuál es la herramienta gráfica clave para planificar las tareas en la organización de eventos y cómo se utiliza?</p>\n<p>·       ¿Cuántas fases existen en la planificación de un evento?</p>\n<p>·       Describe brevemente la importancia de la fase de preparación en la organización de un evento.</p>\n<p>·       ¿Qué elementos se deben definir durante la entrevista/reunión en la fase de preparación?</p>\n<p>·       ¿Por qué se aconseja utilizar un formato audiovisual (como 3D o PPT) en la fase de elaboración de un evento?</p>\n<p>·       ¿Qué dos documentos clave se deben realizar en la fase de elaboración?</p>\n<p>·       ¿Cuál es el principal objetivo de la fase de ejecución de un evento?</p>\n<p>·       ¿Qué actividades se realizan durante la fase de evaluación de un evento? ¿Por qué es importante?</p>\n<p></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moskl6jq-eh709wcig</odePageId>
+  <odeParentPageId>page-moskl6jq-czz49lirs</odeParentPageId>
+  <pageName>CONTINUAMOS EVALUANDO</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CONTINUAMOS EVALUANDO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CONTINUAMOS EVALUANDO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moskl6jq-eh709wcig</odePageId>
+      <odeBlockId>20260420165853BWQZQY</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>35</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moskl6jq-eh709wcig</odePageId>
+          <odeBlockId>20260420165853BWQZQY</odeBlockId>
+          <odeIdeviceId>20260420105619UCPIQB</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="textIdeviceContent"><div class="exe-text-activity"><p style="text-align: center;"><img src="{{context_path}}/content/resources/20260420105619UCPIQB/FOTO_KAHOOT.jpg" alt="KAHOOT" title="KAHOOT" width="100" height="56" /></p>
+<p>El tercer instrumento de evaluación, con la finalidad de motivar al alumnado y hacerlo más partícipe durante las exposiciones de sus compañeros, será un KAHOOT relacionado con el país/países que han presentado. Se trata de una coevaluación, ya que serán los propios compañeros quienes realicen el cuestionario y evalúen a sus propios compañeros. Mi papel en este caso es anotar los resultados obtenidos y otorgar una insignia al ganador/a.</p>
+<p>A través de la observación directa, y los datos obtenidos después de realizar el KAHOOT durante las exposiciones, me cercioraré de aquellos alumnos que han prestado atención durante la exposición y aquellos otros que no han mostrado interés en la actividad.</p>
+<p><a href="https://create.kahoot.it/share/latinoamerica/cba7417c-33e9-4438-a916-6df9484b1d55" title="KAHOOT ALUMNOS">KAHOOT ALUMNOS</a></p></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260420105619UCPIQB","textInfoDurationInput":"","textInfoParticipantsInput":"","textInfoDurationTextInput":"Duration:","textInfoParticipantsTextInput":"Grouping:","textTextarea":"<p style=\"text-align: center;\"><img src=\"files/tmp/2026/04/20/20260420105619FBDFNL/20260420105619UCPIQB/FOTO_KAHOOT.jpg\" alt=\"KAHOOT\" title=\"KAHOOT\" width=\"100\" height=\"56\" /></p>\n<p>El tercer instrumento de evaluación, con la finalidad de motivar al alumnado y hacerlo más partícipe durante las exposiciones de sus compañeros, será un KAHOOT relacionado con el país/países que han presentado. Se trata de una coevaluación, ya que serán los propios compañeros quienes realicen el cuestionario y evalúen a sus propios compañeros. Mi papel en este caso es anotar los resultados obtenidos y otorgar una insignia al ganador/a.</p>\n<p>A través de la observación directa, y los datos obtenidos después de realizar el KAHOOT durante las exposiciones, me cercioraré de aquellos alumnos que han prestado atención durante la exposición y aquellos otros que no han mostrado interés en la actividad.</p>\n<p><a href=\"https://create.kahoot.it/share/latinoamerica/cba7417c-33e9-4438-a916-6df9484b1d55\" title=\"KAHOOT ALUMNOS\">KAHOOT ALUMNOS</a></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moskl6jr-ndpp2mb0z</odePageId>
+  <odeParentPageId>page-moskl6jm-5y7cmjakk</odeParentPageId>
+  <pageName>INFOGRAFÍA DE LA FERIA</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INFOGRAFÍA DE LA FERIA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INFOGRAFÍA DE LA FERIA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moskl6jr-ndpp2mb0z</odePageId>
+      <odeBlockId>20260420165853HGAHGS</odeBlockId>
+      <blockName>INFOGRAFÍA FERIA DE LAS CULTURAS</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>38</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moskl6jr-ndpp2mb0z</odePageId>
+          <odeBlockId>20260420165853HGAHGS</odeBlockId>
+          <odeIdeviceId>20260420105619IXNIKX</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p><a href="{{context_path}}/content/resources/20260420105619IXNIKX/INFOGRAFIA FERIA DE LAS CULTURAS.pdf" target="_blank">INFOGRAFIA FERIA DE LAS CULTURAS.pdf</a></p>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260420105619IXNIKX","textInfoDurationInput":"","textInfoParticipantsInput":"","textInfoDurationTextInput":"Duration:","textInfoParticipantsTextInput":"Grouping:","textTextarea":"<p><a href=\"files/tmp/2026/04/20/20260420105619FBDFNL/20260420105619IXNIKX/INFOGRAFIA FERIA DE LAS CULTURAS.pdf\" target=\"_blank\">INFOGRAFIA FERIA DE LAS CULTURAS.pdf</a></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moskl6jr-ii98s2cxt</odePageId>
+  <odeParentPageId>page-moskl6jr-ndpp2mb0z</odeParentPageId>
+  <pageName>MANOS A LA OBRA</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>MANOS A LA OBRA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>MANOS A LA OBRA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moskl6jr-ii98s2cxt</odePageId>
+      <odeBlockId>20260420165853NSHYQA</odeBlockId>
+      <blockName>BÚSQUEDA DE INFORMACIÓN</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>44</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moskl6jr-ii98s2cxt</odePageId>
+          <odeBlockId>20260420165853NSHYQA</odeBlockId>
+          <odeIdeviceId>20260420105619PYWVNO</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="textIdeviceContent"><div class="exe-text-activity"><p>Buscar información sobre países de interés para el grupo.</p>
+<p>·       ¿Qúe sabéis del país sobre el que vais a trabajar? Haced una ronda de turnos en la que cada miembro del equipo aporte algún dato. Ejemplos de datos: capital, quién gobierna, dónde está situado, ciudades más importantes, idiomas, lugares que visitar , episodios importantes de su historia, platos típicos, etc...</p></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260420105619PYWVNO","textInfoDurationInput":"","textInfoParticipantsInput":"","textInfoDurationTextInput":"Duration:","textInfoParticipantsTextInput":"Grouping:","textTextarea":"<p>Buscar información sobre países de interés para el grupo.</p>\n<p>·       ¿Qúe sabéis del país sobre el que vais a trabajar? Haced una ronda de turnos en la que cada miembro del equipo aporte algún dato. Ejemplos de datos: capital, quién gobierna, dónde está situado, ciudades más importantes, idiomas, lugares que visitar , episodios importantes de su historia, platos típicos, etc...</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moskl6jr-ii98s2cxt</odePageId>
+      <odeBlockId>20260420165853BVKTLW</odeBlockId>
+      <blockName>A Step Ahead</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>47</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moskl6jr-ii98s2cxt</odePageId>
+          <odeBlockId>20260420165853BVKTLW</odeBlockId>
+          <odeIdeviceId>20260420105619RZYULF</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="textIdeviceContent"><div class="exe-text-activity"><p><a href="https://www.youtube.com/watch?v=gjOeTjLOu1M" title="FERIA INTERNACIONAL DE LOS PUEBLOS">https://www.youtube.com/watch?v=gjOeTjLOu1M</a></p></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260420105619RZYULF","textInfoDurationInput":"","textInfoParticipantsInput":"","textInfoDurationTextInput":"Duration:","textInfoParticipantsTextInput":"Grouping:","textTextarea":"<p><a href=\"https://www.youtube.com/watch?v=gjOeTjLOu1M\" title=\"FERIA INTERNACIONAL DE LOS PUEBLOS\">https://www.youtube.com/watch?v=gjOeTjLOu1M</a></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moskl6js-m1yl7f95e</odePageId>
+  <odeParentPageId>page-moskl6jr-ii98s2cxt</odeParentPageId>
+  <pageName>COMPARTIMOS INFORMACIÓN</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>COMPARTIMOS INFORMACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>COMPARTIMOS INFORMACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moskl6js-m1yl7f95e</odePageId>
+      <odeBlockId>20260420165853XHVEPT</odeBlockId>
+      <blockName>Actividad GOOGLE DOCS</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>49</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moskl6js-m1yl7f95e</odePageId>
+          <odeBlockId>20260420165853XHVEPT</odeBlockId>
+          <odeIdeviceId>20260420105619UJOTJK</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="textIdeviceContent"><div class="exe-text-activity"><p>Crear un documento compartido para ir incluyendo toda la in<span style="font-size: 1.05em;">formación del país elegido.</span></p>
+<p><span style="font-size: 1.05em;"><a href="https://workspace.google.com/intl/es/products/drive/" title="Dónde compartir la información">https://workspace.google.com/intl/es/products/drive/</a></span></p>
+<p><span style="font-size: 1.05em;"></span></p></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260420105619UJOTJK","textInfoDurationInput":"","textInfoParticipantsInput":"","textInfoDurationTextInput":"Duration:","textInfoParticipantsTextInput":"Grouping:","textTextarea":"<p>Crear un documento compartido para ir incluyendo toda la in<span style=\"font-size: 1.05em;\">formación del país elegido.</span></p>\n<p><span style=\"font-size: 1.05em;\"><a href=\"https://workspace.google.com/intl/es/products/drive/\" title=\"Dónde compartir la información\">https://workspace.google.com/intl/es/products/drive/</a></span></p>\n<p><span style=\"font-size: 1.05em;\"></span></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moskl6js-m1yl7f95e</odePageId>
+      <odeBlockId>20260420165853QVIFBK</odeBlockId>
+      <blockName>Reflection</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>52</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moskl6js-m1yl7f95e</odePageId>
+          <odeBlockId>20260420165853QVIFBK</odeBlockId>
+          <odeIdeviceId>20260420105619CQRNMR</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="textIdeviceContent"><div class="exe-text-activity"><p>·       ¿Quién va a guardar los materiales que escribáis sobre el país/región? Esa persona será el secretari@. Su responsabilidad es clave, y ello se reflejará en la nota.</p></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260420105619CQRNMR","textInfoDurationInput":"","textInfoParticipantsInput":"","textInfoDurationTextInput":"Duration:","textInfoParticipantsTextInput":"Grouping:","textTextarea":"<p>·       ¿Quién va a guardar los materiales que escribáis sobre el país/región? Esa persona será el secretari@. Su responsabilidad es clave, y ello se reflejará en la nota.</p>","textFeedbackInput":"","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moskl6js-xd40msqdz</odePageId>
+  <odeParentPageId>page-moskl6js-m1yl7f95e</odeParentPageId>
+  <pageName>CARTEL INFORMATIVO</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CARTEL INFORMATIVO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CARTEL INFORMATIVO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moskl6js-xd40msqdz</odePageId>
+      <odeBlockId>20260420165853NMLRHY</odeBlockId>
+      <blockName>Actividad Cartel informativo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>55</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moskl6js-xd40msqdz</odePageId>
+          <odeBlockId>20260420165853NMLRHY</odeBlockId>
+          <odeIdeviceId>20260420105619GIRJBR</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="textIdeviceContent"><div class="exe-text-activity"><p>Realizar un cartel con información sobre el país seleccionado, utilizando la herramienta CANVA. </p>
+<p><a href="https://www.canva.com/" title="Herramienta digital para realizar cartelería.">https://www.canva.com/</a></p>
+<p><img src="{{context_path}}/content/resources/20260420105619GIRJBR/FOTO_CANVA.jpg" alt="CANVA" title="CANVA" width="100" height="100" style="display: block; margin-left: auto; margin-right: auto;" /></p></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260420105619GIRJBR","textInfoDurationInput":"","textInfoParticipantsInput":"","textInfoDurationTextInput":"Duration:","textInfoParticipantsTextInput":"Grouping:","textTextarea":"<p>Realizar un cartel con información sobre el país seleccionado, utilizando la herramienta CANVA. </p>\n<p><a href=\"https://www.canva.com/\" title=\"Herramienta digital para realizar cartelería.\">https://www.canva.com/</a></p>\n<p><img src=\"files/tmp/2026/04/20/20260420105619FBDFNL/20260420105619GIRJBR/FOTO_CANVA.jpg\" alt=\"CANVA\" title=\"CANVA\" width=\"100\" height=\"100\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moskl6js-f0jogiy4f</odePageId>
+  <odeParentPageId>page-moskl6js-m1yl7f95e</odeParentPageId>
+  <pageName>HACEMOS REALIDAD EL PROYECTO</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>HACEMOS REALIDAD EL PROYECTO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>HACEMOS REALIDAD EL PROYECTO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moskl6js-f0jogiy4f</odePageId>
+      <odeBlockId>20260420165853PLWWWR</odeBlockId>
+      <blockName>Creación del stand</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>59</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moskl6js-f0jogiy4f</odePageId>
+          <odeBlockId>20260420165853PLWWWR</odeBlockId>
+          <odeIdeviceId>20260420105619GMYLRX</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="textIdeviceContent"><div class="exe-text-activity"><p>Elaboración del stand en el que se incluya cartelería, folletos, etc.</p>
+<p><img src="{{context_path}}/content/resources/20260420105619GMYLRX/foto_actividad_stand.jpg" alt="" width="740" height="740" /></p></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260420105619GMYLRX","textInfoDurationInput":"","textInfoParticipantsInput":"","textInfoDurationTextInput":"Duration:","textInfoParticipantsTextInput":"Grouping:","textTextarea":"<p>Elaboración del stand en el que se incluya cartelería, folletos, etc.</p>\n<p><img src=\"files/tmp/2026/04/20/20260420105619FBDFNL/20260420105619GMYLRX/foto_actividad_stand.jpg\" alt=\"\" width=\"740\" height=\"740\" /></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moskl6jt-g3in3bifs</odePageId>
+  <odeParentPageId>page-moskl6js-f0jogiy4f</odeParentPageId>
+  <pageName>COMIENZA LA FERIA</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>COMIENZA LA FERIA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>COMIENZA LA FERIA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moskl6jt-g3in3bifs</odePageId>
+      <odeBlockId>20260420165853LRRQAQ</odeBlockId>
+      <blockName>COMIENZA LA FERIA</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>63</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moskl6jt-g3in3bifs</odePageId>
+          <odeBlockId>20260420165853LRRQAQ</odeBlockId>
+          <odeIdeviceId>20260420105619YYDHMG</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="textIdeviceContent"><div class="exe-text-activity"><p>Grabación durante la feria de los diferentes stands por un integrante de cada grupo del curso de Formación Profesional.</p>
+<p></p>
+<p><img src="{{context_path}}/content/resources/20260420105619YYDHMG/Foto_actividad_grabacion.jpg" alt="Foto Feria de los pueblos" title="Foto feria de los pueblos" width="740" height="740" /></p>
+<p></p></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260420105619YYDHMG","textInfoDurationInput":"","textInfoParticipantsInput":"","textInfoDurationTextInput":"Duration:","textInfoParticipantsTextInput":"Grouping:","textTextarea":"<p>Grabación durante la feria de los diferentes stands por un integrante de cada grupo del curso de Formación Profesional.</p>\n<p></p>\n<p><img src=\"files/tmp/2026/04/20/20260420105619FBDFNL/20260420105619YYDHMG/Foto_actividad_grabacion.jpg\" alt=\"Foto Feria de los pueblos\" title=\"Foto feria de los pueblos\" width=\"740\" height=\"740\" /></p>\n<p></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moskl6jt-gyminrlhy</odePageId>
+  <odeParentPageId>page-moskl6jt-g3in3bifs</odeParentPageId>
+  <pageName>CLAUSURA EVENTO</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CLAUSURA EVENTO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CLAUSURA EVENTO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moskl6jt-gyminrlhy</odePageId>
+      <odeBlockId>20260420165853OOXYPK</odeBlockId>
+      <blockName>Presentación de la actividad realizada en clase</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>67</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moskl6jt-gyminrlhy</odePageId>
+          <odeBlockId>20260420165853OOXYPK</odeBlockId>
+          <odeIdeviceId>20260420105619AWMYLQ</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="textIdeviceContent"><div class="exe-text-activity"><p>Presentación oral en clase de los diferentes stands, apoyándose en herramientas digitales, y posteriormente se les realizará preguntas sobre la misma a los compañeros.</p>
+<p><img src="{{context_path}}/content/resources/20260420105619AWMYLQ/creativo-stand-exposicion-isometrico_23-2147948684.jpg" alt="Presentaciones orales" title="Presentaciones orales" width="740" height="740" /></p></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260420105619AWMYLQ","textInfoDurationInput":"","textInfoParticipantsInput":"","textInfoDurationTextInput":"Duration:","textInfoParticipantsTextInput":"Grouping:","textTextarea":"<p>Presentación oral en clase de los diferentes stands, apoyándose en herramientas digitales, y posteriormente se les realizará preguntas sobre la misma a los compañeros.</p>\n<p><img src=\"files/tmp/2026/04/20/20260420105619FBDFNL/20260420105619AWMYLQ/creativo-stand-exposicion-isometrico_23-2147948684.jpg\" alt=\"Presentaciones orales\" title=\"Presentaciones orales\" width=\"740\" height=\"740\" /></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moskl6ju-0ply8epnk</odePageId>
+  <odeParentPageId>page-moskl6jr-ndpp2mb0z</odeParentPageId>
+  <pageName>LAVADO  y CAMBIOS DE FORMA EN EL CABELLO</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>LAVADO  y CAMBIOS DE FORMA EN EL CABELLO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>LAVADO  y CAMBIOS DE FORMA EN EL CABELLO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moskl6ju-0ply8epnk</odePageId>
+      <odeBlockId>20260420165853DCULUT</odeBlockId>
+      <blockName>INTRODUCCIÓN</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moskl6ju-0ply8epnk</odePageId>
+          <odeBlockId>20260420165853DCULUT</odeBlockId>
+          <odeIdeviceId>20260420132357120QHK</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>El siguiente proyecto educativo está diseñado para el alumnado de 1º de Formación Profesional de Grado Básico de Peluquería Y Estética, para el módulo de Lavado y Cambios de Forma en el Cabello.</p>
+<p>A través de este proyecto, pretendemos que el alumnado adquiero los conocimientos, las habilidades y las destrezas necesarias para realizar correctamente una "Higiene Capilar".</p>
+<p>Trabajado desde un enfoque científico teórico- procedimental, combinando las explicaciones con las demostraciones prácticas en el aula-taller, fomentando el uso de las herramientas digitales como apoyo al aprendizaje, favoreciendo la motivación, la participación activa y el desarrollo de la competencia digital del alumnado.</p>
+<p>Vamos a trabajar el RA·: Lava/ Acondiciona el cabello, relacionándolo con las características del mismo.</p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260420132357120QHK","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El siguiente proyecto educativo está diseñado para el alumnado de 1º de Formación Profesional de Grado Básico de Peluquería Y Estética, para el módulo de Lavado y Cambios de Forma en el Cabello.</p>\n<p>A través de este proyecto, pretendemos que el alumnado adquiero los conocimientos, las habilidades y las destrezas necesarias para realizar correctamente una \"Higiene Capilar\".</p>\n<p>Trabajado desde un enfoque científico teórico- procedimental, combinando las explicaciones con las demostraciones prácticas en el aula-taller, fomentando el uso de las herramientas digitales como apoyo al aprendizaje, favoreciendo la motivación, la participación activa y el desarrollo de la competencia digital del alumnado.</p>\n<p>Vamos a trabajar el RA·: Lava/ Acondiciona el cabello, relacionándolo con las características del mismo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
